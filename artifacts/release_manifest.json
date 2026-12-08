@@ -4,16 +4,16 @@
   "network": "studionet",
   "chain_id": 61999,
   "rpc_url": "https://studio.genlayer.com/api",
-  "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4",
-  "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4",
+  "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121",
+  "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121",
   "repo_url": "https://github.com/Kanezar3/Blind-Tender",
-  "commit_sha": "780698d213d0673c148210a0a3766574bf3e6eb2",
-  "contract_blob_sha": "05911307c505e4c9b1920e132f8e929e3d43984b",
-  "contract_sha256": "ce9f9d9a4341bc23feee367eb0e09345ab5519ae450b510d08a856ac098830c5",
-  "on_chain_code_sha256": "ce9f9d9a4341bc23feee367eb0e09345ab5519ae450b510d08a856ac098830c5",
+  "commit_sha": "417785f58a2898a0c5a5ff77c05deb4f3eb9eeec",
+  "contract_blob_sha": "cafcbcd6c8bcbfbf5d98b1736911be13bd0c68f5",
+  "contract_sha256": "3f9dee114ecc53f376dbf27941e7059f6d0e8db6aeb6c992d400aeed02cac7ed",
+  "on_chain_code_sha256": "3f9dee114ecc53f376dbf27941e7059f6d0e8db6aeb6c992d400aeed02cac7ed",
   "deployed_source_byte_identical": true,
-  "pinned_contract_url": "https://github.com/Kanezar3/Blind-Tender/blob/780698d213d0673c148210a0a3766574bf3e6eb2/contracts/blind_tender.py",
-  "pinned_contract_raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/contracts/blind_tender.py",
+  "pinned_contract_url": "https://github.com/Kanezar3/Blind-Tender/blob/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/contracts/blind_tender.py",
+  "pinned_contract_raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/contracts/blind_tender.py",
   "runner": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
   "runner_probe": {
     "network": "studionet",
@@ -35,8 +35,8 @@
   "constructor_args": [],
   "deploy_tx": {
     "step": "DEPLOY",
-    "tx_hash": "0x10736e2eee43d6a72c3bdc7b5592900ea39461b7394813cd3627c7d90ad571cd",
-    "explorer_url": "https://explorer-studio.genlayer.com/tx/0x10736e2eee43d6a72c3bdc7b5592900ea39461b7394813cd3627c7d90ad571cd",
+    "tx_hash": "0xf12d7f983104fc667fbc3cd3aa49e0c191b95e856270630c74ae2ea3be90fc81",
+    "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf12d7f983104fc667fbc3cd3aa49e0c191b95e856270630c74ae2ea3be90fc81",
     "accepted_seen": true,
     "observed_statuses": [
       "PENDING",
@@ -49,50 +49,51 @@
     "return_or_error": "null",
     "stderr": null,
     "votes": {
-      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
       "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
     },
     "expected_failure": false,
-    "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+    "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
   },
   "accounts": {
-    "buyer": "0x82aF55c240f251B7A77D8d2e08F021B9fB0EB7C8",
-    "vendorA": "0x5b5bEa56F39828a79560b1663588B0301df065Dd",
-    "vendorB": "0xd20a86325b417266A091C19b4c59Fa86CBcB532E",
-    "vendorC": "0x868635FBF3B49529b308381b5076401Ba98B00Db",
-    "auditor": "0x2aAbEE21483c11fD430E77910e039254D00FdFfE",
-    "attacker": "0xBC1b49bfE7f4bF981fDa3e97D066D09D4537FA28"
+    "buyer": "0xEe24133CDC7a8436bB90DFd3AECA35A6626C24Bc",
+    "vendorA": "0xBC6b3E544b0251BDa646b62dF97fb6b9155cb0b3",
+    "vendorB": "0xaa9C3b327f4CCc6f27EAA14A5Ae472eb4aA6AAAa",
+    "vendorC": "0xfbf874Ac6DD69105CE407a1b71f4C2adF5146270",
+    "auditor": "0xBF28FB3a7EeF29cb959dF416389402E55672B8a6",
+    "attacker": "0x8E60AdD5aBc260298FEdf3376970758099721890"
   },
   "evidence_fixtures": {
     "bid_a": {
       "path": "evidence/bid_a_lowball_no_cert.txt",
       "bytes": 1162,
       "sha256": "55d9926c6e42cef63eb73969342bb2eb61bdf260274c6e351c94f6b20e4bfbc2",
-      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_a_lowball_no_cert.txt"
+      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_a_lowball_no_cert.txt"
     },
     "bid_b": {
       "path": "evidence/bid_b_compliant_winner.txt",
       "bytes": 1015,
       "sha256": "c5e88ffa6efefb2a80917b2d6d46654013176d4f949e81d0d2165978f9cc6c50",
-      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_b_compliant_winner.txt"
+      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_b_compliant_winner.txt"
     },
     "bid_c": {
       "path": "evidence/bid_c_compliant_runnerup.txt",
       "bytes": 931,
       "sha256": "eb35d18e5d2bbc4c2f526f75d815fd76eaee094333a302393dbdf6c778ef48bf",
-      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_c_compliant_runnerup.txt"
+      "raw_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_c_compliant_runnerup.txt"
     }
   },
   "transactions": [
     {
       "step": "X1_INSUFFICIENT_ESCROW_BALANCE",
-      "tx_hash": "0xccde67f06140a0e712c31082da3a224c1d3dae400930eb25d51eb3b1e5ba7a7e",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xccde67f06140a0e712c31082da3a224c1d3dae400930eb25d51eb3b1e5ba7a7e",
+      "tx_hash": "0x58926d0d8eb384d9bd215488ce19f61779cb8f1349021ef655b9327b844ec9f3",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x58926d0d8eb384d9bd215488ce19f61779cb8f1349021ef655b9327b844ec9f3",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
         "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
@@ -103,21 +104,22 @@
       "return_or_error": "INSUFFICIENT_ESCROW_BALANCE",
       "stderr": null,
       "votes": {
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
         "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S0_DEPOSIT_BUYER",
-      "tx_hash": "0x1aaa75873f1b79b35ed5d60b325aae9e88e3a90b694c9536a74abb589568f15c",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x1aaa75873f1b79b35ed5d60b325aae9e88e3a90b694c9536a74abb589568f15c",
+      "tx_hash": "0xe40d8b855ef6d707086bd58e986c0f9235ea6754abb7508f2f236bae5192abbe",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xe40d8b855ef6d707086bd58e986c0f9235ea6754abb7508f2f236bae5192abbe",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
         "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
@@ -128,23 +130,22 @@
       "return_or_error": "1000",
       "stderr": null,
       "votes": {
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S0A_DEPOSIT_VENDOR_A",
-      "tx_hash": "0x7815a6ea07bd8a6de1afd7cd9a3ef9704999b88f9023aeb90b23a05e8a842632",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x7815a6ea07bd8a6de1afd7cd9a3ef9704999b88f9023aeb90b23a05e8a842632",
+      "tx_hash": "0x9ba769ed425814d3821bf119dd40a3687bd8dfdf0d085a8856c90a5bd0e20bbd",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9ba769ed425814d3821bf119dd40a3687bd8dfdf0d085a8856c90a5bd0e20bbd",
       "accepted_seen": true,
       "observed_statuses": [
-        "PENDING",
-        "PROPOSING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -154,19 +155,45 @@
       "return_or_error": "50",
       "stderr": null,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S0B_DEPOSIT_VENDOR_B",
-      "tx_hash": "0x4a8519657f498f6a60d5cb5f72d685b3220101bf8c495ee056c67174e5feeda2",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x4a8519657f498f6a60d5cb5f72d685b3220101bf8c495ee056c67174e5feeda2",
+      "tx_hash": "0x55570d9b29f81b21c7ff223502ab724857ca4033d46a247ca343a92d72a8303d",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x55570d9b29f81b21c7ff223502ab724857ca4033d46a247ca343a92d72a8303d",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "REVEALING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "50",
+      "stderr": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S0C_DEPOSIT_VENDOR_C",
+      "tx_hash": "0x19d30b3f69c62503c5b76df902910ca84687540be1b189486ba304b9654335cd",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x19d30b3f69c62503c5b76df902910ca84687540be1b189486ba304b9654335cd",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -180,44 +207,19 @@
       "return_or_error": "50",
       "stderr": null,
       "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
-    },
-    {
-      "step": "S0C_DEPOSIT_VENDOR_C",
-      "tx_hash": "0xa2c1b0dfe94f6c9bb066fdd4febb164ef2694f917ebcbace0e0006ac064bdf37",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xa2c1b0dfe94f6c9bb066fdd4febb164ef2694f917ebcbace0e0006ac064bdf37",
-      "accepted_seen": true,
-      "observed_statuses": [
-        "PENDING",
-        "ACCEPTED",
-        "FINALIZED"
-      ],
-      "final_status": "FINALIZED",
-      "consensus_result": "MAJORITY_AGREE",
-      "leader_execution_result": "SUCCESS",
-      "return_or_error": "50",
-      "stderr": null,
-      "votes": {
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
-      },
-      "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S1_OPEN_TENDER",
-      "tx_hash": "0x726e7759225b46cba7d1d2ba3d4c7af915a32bf98838bef16d3bde522dcdb727",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x726e7759225b46cba7d1d2ba3d4c7af915a32bf98838bef16d3bde522dcdb727",
+      "tx_hash": "0x84c3c371ca97f07a046d09b8daee283e5813620554c91246ec6596b36a8893e7",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x84c3c371ca97f07a046d09b8daee283e5813620554c91246ec6596b36a8893e7",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -231,19 +233,19 @@
       "return_or_error": "TENDER_OPENED:bess-live-v2:MIN_BOND_50",
       "stderr": null,
       "votes": {
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X2_INSUFFICIENT_BID_BOND",
-      "tx_hash": "0x876a246fd4ea84ec41da8c4d05860903064eb67e2429f6559697935743fed42d",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x876a246fd4ea84ec41da8c4d05860903064eb67e2429f6559697935743fed42d",
+      "tx_hash": "0x7025a387ea8c2801fcfe96e9fa85d1ad92b3870adf7d82dee7d8367661922e80",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x7025a387ea8c2801fcfe96e9fa85d1ad92b3870adf7d82dee7d8367661922e80",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -257,21 +259,22 @@
       "return_or_error": "INSUFFICIENT_BID_BOND",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X3_BUYER_CANNOT_BID",
-      "tx_hash": "0x2eb0b1eecb36edb86fb1732f404cef7468b307292aba903e87407a57c479ad2e",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2eb0b1eecb36edb86fb1732f404cef7468b307292aba903e87407a57c479ad2e",
+      "tx_hash": "0x46ba4548435dd6b15d979cf82ab5796f09a8b6db6e950b085f1b74cc2d193a44",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x46ba4548435dd6b15d979cf82ab5796f09a8b6db6e950b085f1b74cc2d193a44",
       "accepted_seen": true,
       "observed_statuses": [
+        "PROPOSING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -281,23 +284,23 @@
       "return_or_error": "BUYER_CANNOT_BID",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S2A_COMMIT_BID_A",
-      "tx_hash": "0xc5e60055dd6197f106c0d691b275259ff99a689a9b6c171ebdda6f83684d28c4",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc5e60055dd6197f106c0d691b275259ff99a689a9b6c171ebdda6f83684d28c4",
+      "tx_hash": "0x3e4a5d3cdb02cebde85f0196591906d105e4744baeb09081bdfd67037eacd3e9",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x3e4a5d3cdb02cebde85f0196591906d105e4744baeb09081bdfd67037eacd3e9",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
-        "PROPOSING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -307,22 +310,23 @@
       "return_or_error": "BID_COMMITTED:bess-live-v2:bid-a:COMMIT_OPEN",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S2B_COMMIT_BID_B",
-      "tx_hash": "0x6f44def5a8b246a6f9ff329c1d936bf0d75dbd7fa9a73e8f98aaf01a05ead28f",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x6f44def5a8b246a6f9ff329c1d936bf0d75dbd7fa9a73e8f98aaf01a05ead28f",
+      "tx_hash": "0xa1bc5ae290388b4018af97274f8e4cdfd72d8f16a422284b3d9bb94d15783a6f",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xa1bc5ae290388b4018af97274f8e4cdfd72d8f16a422284b3d9bb94d15783a6f",
       "accepted_seen": true,
       "observed_statuses": [
-        "COMMITTING",
+        "PENDING",
+        "REVEALING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -332,21 +336,22 @@
       "return_or_error": "BID_COMMITTED:bess-live-v2:bid-b:COMMIT_OPEN",
       "stderr": null,
       "votes": {
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S2C_COMMIT_BID_C",
-      "tx_hash": "0x2b1db4370bd9a3294306f0a2c5f5c4d91953acfd45516c90378ab3ce95efd258",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2b1db4370bd9a3294306f0a2c5f5c4d91953acfd45516c90378ab3ce95efd258",
+      "tx_hash": "0xf1d0af64eab20ed0ad5320e65d5d6255f13b20ba9b511e3b396990311a3ce93a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf1d0af64eab20ed0ad5320e65d5d6255f13b20ba9b511e3b396990311a3ce93a",
       "accepted_seen": true,
       "observed_statuses": [
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -356,22 +361,23 @@
       "return_or_error": "BID_COMMITTED:bess-live-v2:bid-c:REVEAL_OPEN",
       "stderr": null,
       "votes": {
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X4_UNAUTHORIZED_REVEAL",
-      "tx_hash": "0x19d205e3f3195d7e5fbc4fe11e4a0ae5c1e0ae6a4ec54c54f0c1b8e24fec6bfd",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x19d205e3f3195d7e5fbc4fe11e4a0ae5c1e0ae6a4ec54c54f0c1b8e24fec6bfd",
+      "tx_hash": "0x852a802cd466c6db3c14fcf2c0433de78874fd563c1b791f3badd5570a5314d9",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x852a802cd466c6db3c14fcf2c0433de78874fd563c1b791f3badd5570a5314d9",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -381,19 +387,19 @@
       "return_or_error": "UNAUTHORIZED_CALLER",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X5_COMMITMENT_MISMATCH_PRICE",
-      "tx_hash": "0x954f7114fd0c3cfa459414121cb5454573337e3a3bb822d1b6b47496cadf99cc",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x954f7114fd0c3cfa459414121cb5454573337e3a3bb822d1b6b47496cadf99cc",
+      "tx_hash": "0xf1442c33afa7f852cfc7ad7b5156614b5fa4ea7e5f243b7b6d61de0b0ac53b6a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf1442c33afa7f852cfc7ad7b5156614b5fa4ea7e5f243b7b6d61de0b0ac53b6a",
       "accepted_seen": true,
       "observed_statuses": [
         "PROPOSING",
@@ -406,21 +412,23 @@
       "return_or_error": "COMMITMENT_MISMATCH",
       "stderr": null,
       "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X6_COMMITMENT_MISMATCH_DOSSIER",
-      "tx_hash": "0xd4aee976d79a1f3474b928bb3f24a8a3a08745d17cec246f14a7d7e263a22e62",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xd4aee976d79a1f3474b928bb3f24a8a3a08745d17cec246f14a7d7e263a22e62",
+      "tx_hash": "0x9ca8c3669eb5cb7e6edbf3be9bb380dbce91b179eb9eae817fd6913fa3eff518",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9ca8c3669eb5cb7e6edbf3be9bb380dbce91b179eb9eae817fd6913fa3eff518",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -430,22 +438,24 @@
       "return_or_error": "COMMITMENT_MISMATCH",
       "stderr": null,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X7_UNPINNED_MAIN_URL",
-      "tx_hash": "0xb08f6bb3537f4e90c749bf454ad68179f240d6da9b187389ee67227287a68706",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb08f6bb3537f4e90c749bf454ad68179f240d6da9b187389ee67227287a68706",
+      "tx_hash": "0xb36a6f13e0455868f9af83e3c88306eecd85d7e03d58e5ff31969c03ba168523",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb36a6f13e0455868f9af83e3c88306eecd85d7e03d58e5ff31969c03ba168523",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
         "PROPOSING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -455,22 +465,23 @@
       "return_or_error": "INVALID_EVIDENCE_URL",
       "stderr": null,
       "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X8_FOREIGN_REPO_URL",
-      "tx_hash": "0x9301559184af2346c391545ca5729ce0aaee6bbaacd3df63dddf44309f7eba1c",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9301559184af2346c391545ca5729ce0aaee6bbaacd3df63dddf44309f7eba1c",
+      "tx_hash": "0xbf4d6aa6e9247e7b574d707d1168a2e9954aa83d9675c6e04f90027d9ed2de33",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xbf4d6aa6e9247e7b574d707d1168a2e9954aa83d9675c6e04f90027d9ed2de33",
       "accepted_seen": true,
       "observed_statuses": [
-        "PROPOSING",
+        "PENDING",
+        "REVEALING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -480,23 +491,23 @@
       "return_or_error": "REPO_PREFIX_MISMATCH",
       "stderr": null,
       "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S3A_REVEAL_BID_A",
-      "tx_hash": "0x62ceed73f72cd440fdb25bc93c2074f73ec5972aaf081f9307f00d1e6029489c",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x62ceed73f72cd440fdb25bc93c2074f73ec5972aaf081f9307f00d1e6029489c",
+      "tx_hash": "0xaf0cb9fea25571e8fafccf2cf73c768e7a1c28bf7a9a2c44df0e951928a9adf1",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xaf0cb9fea25571e8fafccf2cf73c768e7a1c28bf7a9a2c44df0e951928a9adf1",
       "accepted_seen": true,
       "observed_statuses": [
-        "PENDING",
-        "COMMITTING",
+        "PROPOSING",
+        "ACCEPTED",
         "FINALIZED"
       ],
       "final_status": "FINALIZED",
@@ -505,22 +516,23 @@
       "return_or_error": "BID_REVEALED:bess-live-v2:bid-a:PRICE_417",
       "stderr": null,
       "votes": {
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S3B_REVEAL_BID_B",
-      "tx_hash": "0x976be02a7b9fcca60588e2cb134946430c212bcdc1b5cbda1387f535646f4940",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x976be02a7b9fcca60588e2cb134946430c212bcdc1b5cbda1387f535646f4940",
+      "tx_hash": "0x41d6252369af3c13d53f28bd37a94418a59a87d22c90e770ae43f4dab9bf65f4",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x41d6252369af3c13d53f28bd37a94418a59a87d22c90e770ae43f4dab9bf65f4",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -530,21 +542,23 @@
       "return_or_error": "BID_REVEALED:bess-live-v2:bid-b:PRICE_673",
       "stderr": null,
       "votes": {
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S3C_REVEAL_BID_C",
-      "tx_hash": "0xa011ec05da7e3c230d42b32d266f82542d6d4f44b22e933795f8ee90086e5b34",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xa011ec05da7e3c230d42b32d266f82542d6d4f44b22e933795f8ee90086e5b34",
+      "tx_hash": "0x66f199a6af3b1bbec873a1820ad88b6b96e150aece8b548ca53e013d8d539030",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x66f199a6af3b1bbec873a1820ad88b6b96e150aece8b548ca53e013d8d539030",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -554,22 +568,23 @@
       "return_or_error": "BID_REVEALED:bess-live-v2:bid-c:PRICE_829",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X9_PREMATURE_AWARD",
-      "tx_hash": "0x86d38f4cfff981bee04f5d681f97aa62f04c5a7156625c342aefe0e39f2bca30",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x86d38f4cfff981bee04f5d681f97aa62f04c5a7156625c342aefe0e39f2bca30",
+      "tx_hash": "0xe170b1f4cea0407bc7cca8b76f067ac3ec2103cbf1172e98233691b43f72e245",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xe170b1f4cea0407bc7cca8b76f067ac3ec2103cbf1172e98233691b43f72e245",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
+        "PROPOSING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -579,19 +594,19 @@
       "return_or_error": "UNEVALUATED_BID_EXISTS",
       "stderr": null,
       "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
         "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S4A_EVAL_BID_A",
-      "tx_hash": "0xbf097299382277a736849f2ad38e710a60ea558c84de64332d3b7b27af4b0b57",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xbf097299382277a736849f2ad38e710a60ea558c84de64332d3b7b27af4b0b57",
+      "tx_hash": "0xac22549e97e55b29039aedf180a078529efb8bd9db36b005d7a0f9a82302344f",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xac22549e97e55b29039aedf180a078529efb8bd9db36b005d7a0f9a82302344f",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -606,22 +621,24 @@
       "return_or_error": "EVALUATED:bess-live-v2:bid-a:DISQUALIFIED:COMPLIANCE_CERT_MISSING",
       "stderr": null,
       "votes": {
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S4B_EVAL_BID_B",
-      "tx_hash": "0x66a0a3cb914cd173a82084beafb0bed1108f4eacc7ba260f7d8fc8e85724c9e6",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x66a0a3cb914cd173a82084beafb0bed1108f4eacc7ba260f7d8fc8e85724c9e6",
+      "tx_hash": "0x24efbe388119c51c74681c8df474b894f8fbfa17d0a5334229862b68a57d98ad",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x24efbe388119c51c74681c8df474b894f8fbfa17d0a5334229862b68a57d98ad",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
+        "PROPOSING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
@@ -631,21 +648,22 @@
       "return_or_error": "EVALUATED:bess-live-v2:bid-b:ELIGIBLE:ALL_REQUIREMENTS_MET",
       "stderr": null,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "S4C_EVAL_BID_C",
-      "tx_hash": "0xe8d4433b5c1c4a561392a523bd615accaa49d83fd936212bebc90585f1a19ae7",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xe8d4433b5c1c4a561392a523bd615accaa49d83fd936212bebc90585f1a19ae7",
+      "tx_hash": "0x5bfa7edecdb968073b952d7a301800011dd3986c11169d445f26d20164d66602",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x5bfa7edecdb968073b952d7a301800011dd3986c11169d445f26d20164d66602",
       "accepted_seen": true,
       "observed_statuses": [
+        "PROPOSING",
         "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
@@ -656,19 +674,172 @@
       "return_or_error": "EVALUATED:bess-live-v2:bid-c:ELIGIBLE:ALL_REQUIREMENTS_MET",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
       "step": "X10_REPLAY_CONCLUDED_EVAL",
-      "tx_hash": "0xb7e9b5d827a516135ab1c30426c6daece7eb89fcdccbe8e84e8803dcdf43a71f",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb7e9b5d827a516135ab1c30426c6daece7eb89fcdccbe8e84e8803dcdf43a71f",
+      "tx_hash": "0x610126140a1dec89890ac31b30cc44f2a499d2ded2adfcc940654ddd48226230",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x610126140a1dec89890ac31b30cc44f2a499d2ded2adfcc940654ddd48226230",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PROPOSING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "ERROR",
+      "return_or_error": "BID_ALREADY_CONCLUDED",
+      "stderr": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      },
+      "expected_failure": true,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S5_AWARD_TENDER",
+      "tx_hash": "0x889dacf5e5b3e5cd91688054a322496b7d79e45dea611685e6c587281107ab83",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x889dacf5e5b3e5cd91688054a322496b7d79e45dea611685e6c587281107ab83",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "AWARDED:bess-live-v2:bid-b:PRICE_829",
+      "stderr": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S6A_WITHDRAW_VENDOR_B",
+      "tx_hash": "0x757c9caf233d56633fc77410ce2026120d902af2e2af399b5d7683f10430c4e4",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x757c9caf233d56633fc77410ce2026120d902af2e2af399b5d7683f10430c4e4",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "879",
+      "stderr": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S6B_WITHDRAW_BUYER",
+      "tx_hash": "0xb8756ab9fb84b8c8f25af4ee824bbb0ba78e320e87689033259200c9bcdb4a27",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xb8756ab9fb84b8c8f25af4ee824bbb0ba78e320e87689033259200c9bcdb4a27",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PROPOSING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "171",
+      "stderr": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S6C_WITHDRAW_VENDOR_A",
+      "tx_hash": "0x0bc5b51c45d31a1559658322555b2852352777d6b59f15de73b502c687de9ad7",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x0bc5b51c45d31a1559658322555b2852352777d6b59f15de73b502c687de9ad7",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "50",
+      "stderr": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S6D_WITHDRAW_VENDOR_C",
+      "tx_hash": "0x09ebc4fc7469fa383baf5d14f3f1e7b098e821682f0619f5081452cd56e36c1f",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x09ebc4fc7469fa383baf5d14f3f1e7b098e821682f0619f5081452cd56e36c1f",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "REVEALING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "50",
+      "stderr": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "X11_NO_PENDING_PAYOUT",
+      "tx_hash": "0xbe26d5f702747ecaacdb87e20a89d246a2b1f5aacd560f919a6173d3446405a7",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xbe26d5f702747ecaacdb87e20a89d246a2b1f5aacd560f919a6173d3446405a7",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -679,47 +850,22 @@
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
       "leader_execution_result": "ERROR",
-      "return_or_error": "BID_ALREADY_CONCLUDED",
+      "return_or_error": "NO_PENDING_PAYOUT",
       "stderr": null,
       "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
         "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree"
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
       },
       "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
-      "step": "S5_AWARD_TENDER",
-      "tx_hash": "0x457faa4d254fcb801d285870667e8825633943fd02b10f037d900a66e68f8496",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x457faa4d254fcb801d285870667e8825633943fd02b10f037d900a66e68f8496",
-      "accepted_seen": true,
-      "observed_statuses": [
-        "PENDING",
-        "ACCEPTED",
-        "FINALIZED"
-      ],
-      "final_status": "FINALIZED",
-      "consensus_result": "MAJORITY_AGREE",
-      "leader_execution_result": "SUCCESS",
-      "return_or_error": "AWARDED:bess-live-v2:bid-b:PRICE_829",
-      "stderr": null,
-      "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
-      },
-      "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
-    },
-    {
-      "step": "S6A_WITHDRAW_VENDOR_B",
-      "tx_hash": "0x6b6be911f9752fffd8032bb75da4e1fbc8491ab190f8cfe469e69dce453325d5",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x6b6be911f9752fffd8032bb75da4e1fbc8491ab190f8cfe469e69dce453325d5",
+      "step": "U0_DEPOSIT_BUYER_UNWIND",
+      "tx_hash": "0xdf5825e1ab292b53a8b9caa590cf04edef7089c56ea8673e9b23aea7da1a69fb",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xdf5825e1ab292b53a8b9caa590cf04edef7089c56ea8673e9b23aea7da1a69fb",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -730,22 +876,73 @@
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
       "leader_execution_result": "SUCCESS",
-      "return_or_error": "879",
+      "return_or_error": "100",
       "stderr": null,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
-      "step": "S6B_WITHDRAW_BUYER",
-      "tx_hash": "0x5424f0aa2aa48c922a86e58a35923bbc58e2440c6f428d58e81e4c7bb8e29a58",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x5424f0aa2aa48c922a86e58a35923bbc58e2440c6f428d58e81e4c7bb8e29a58",
+      "step": "U0A_DEPOSIT_VENDOR_A_UNWIND",
+      "tx_hash": "0x5014f9bea1759c4aaad05ba90e30986e1d7fda22e22d1385ad41116dcdbfddb0",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x5014f9bea1759c4aaad05ba90e30986e1d7fda22e22d1385ad41116dcdbfddb0",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "10",
+      "stderr": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U0B_DEPOSIT_VENDOR_B_UNWIND",
+      "tx_hash": "0x91e98fa8efff0f19560da53f5c0664aef42612388d260c101183b5ce94b1693b",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x91e98fa8efff0f19560da53f5c0664aef42612388d260c101183b5ce94b1693b",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "10",
+      "stderr": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U1_OPEN_UNWIND_TENDER",
+      "tx_hash": "0xddcb0bfa6ff9fa9fc5c3b052a6bd79d776a755dec9403b3ed543cd69e3cccb86",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xddcb0bfa6ff9fa9fc5c3b052a6bd79d776a755dec9403b3ed543cd69e3cccb86",
       "accepted_seen": true,
       "observed_statuses": [
         "PENDING",
@@ -756,22 +953,150 @@
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
       "leader_execution_result": "SUCCESS",
-      "return_or_error": "171",
+      "return_or_error": "TENDER_OPENED:bess-unwind-guard:MIN_BOND_10",
       "stderr": null,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
         "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
-      "step": "S6C_WITHDRAW_VENDOR_A",
-      "tx_hash": "0x2e71ea2eb860ebce7b934798586262cd62f813740d80d34977818f0573a83257",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2e71ea2eb860ebce7b934798586262cd62f813740d80d34977818f0573a83257",
+      "step": "U2A_COMMIT_U_A",
+      "tx_hash": "0xf01e972d2e4f8573d4d0a488eb346887393d08f2592ae15ca0b5bf65295fb206",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf01e972d2e4f8573d4d0a488eb346887393d08f2592ae15ca0b5bf65295fb206",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "BID_COMMITTED:bess-unwind-guard:u-a:COMMIT_OPEN",
+      "stderr": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U2B_COMMIT_U_B",
+      "tx_hash": "0x09c636430f8c962d44876fcc19617300ac06b55297d2bafb48b341dad4d0193a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x09c636430f8c962d44876fcc19617300ac06b55297d2bafb48b341dad4d0193a",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "BID_COMMITTED:bess-unwind-guard:u-b:REVEAL_OPEN",
+      "stderr": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U3A_REVEAL_U_A_404",
+      "tx_hash": "0x24dabd0991a0b73321a39952b3e8708372bebb31516ce9f2eb485f07166e08f8",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x24dabd0991a0b73321a39952b3e8708372bebb31516ce9f2eb485f07166e08f8",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PROPOSING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "BID_REVEALED:bess-unwind-guard:u-a:PRICE_80",
+      "stderr": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4A_EVAL_U_A_ATTEMPT_1",
+      "tx_hash": "0x6b156f5523d2cdad0ad9cf490ce54856134c2ea150830972937283e6f03d9063",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x6b156f5523d2cdad0ad9cf490ce54856134c2ea150830972937283e6f03d9063",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PROPOSING",
+        "REVEALING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4A_EVAL_U_A_ATTEMPT_2",
+      "tx_hash": "0x7b1da88e8f596d3c0dd46b383085850f6c10a9371bfb8c4de059c024d7b6cf87",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x7b1da88e8f596d3c0dd46b383085850f6c10a9371bfb8c4de059c024d7b6cf87",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4A_EVAL_U_A_ATTEMPT_3",
+      "tx_hash": "0x121b29fd6f3b662f4180331bbc567a78bd7c946318ee319a4b83ed68af467062",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x121b29fd6f3b662f4180331bbc567a78bd7c946318ee319a4b83ed68af467062",
       "accepted_seen": true,
       "observed_statuses": [
         "COMMITTING",
@@ -781,24 +1106,208 @@
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
       "leader_execution_result": "SUCCESS",
-      "return_or_error": "50",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
       "stderr": null,
       "votes": {
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
-      "step": "S6D_WITHDRAW_VENDOR_C",
-      "tx_hash": "0xe7ec77a7927a933254acc218d83d5797116672f0c4d38f867c088b4e28850140",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xe7ec77a7927a933254acc218d83d5797116672f0c4d38f867c088b4e28850140",
+      "step": "U4A_EVAL_U_A_ATTEMPT_4",
+      "tx_hash": "0x5c4fbc91b865dc9bfbdbb14cef58d1fa1832da9f0a4d2ef2fc67ca3e736e0e1d",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x5c4fbc91b865dc9bfbdbb14cef58d1fa1832da9f0a4d2ef2fc67ca3e736e0e1d",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4A_EVAL_U_A_ATTEMPT_5",
+      "tx_hash": "0xff70ceafbb4a54018316d0268ed26b3a521508a1206963164972abeee8789790",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xff70ceafbb4a54018316d0268ed26b3a521508a1206963164972abeee8789790",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "X12_EARLY_UNWIND_BLOCKED",
+      "tx_hash": "0xc9f343bacbdcb7218efc4a455672fbd2130e6acc79b8ccf4d543675b6f1a91ef",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc9f343bacbdcb7218efc4a455672fbd2130e6acc79b8ccf4d543675b6f1a91ef",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "ERROR",
+      "return_or_error": "UNWIND_CONDITIONS_NOT_MET",
+      "stderr": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "expected_failure": true,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U3B_REVEAL_U_B_404",
+      "tx_hash": "0x7251cd24bd000cdfc3113ba351c469e7d1c67cdb9d2fa3e422cec0c5b94ccf1b",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x7251cd24bd000cdfc3113ba351c469e7d1c67cdb9d2fa3e422cec0c5b94ccf1b",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "BID_REVEALED:bess-unwind-guard:u-b:PRICE_90",
+      "stderr": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4B_EVAL_U_B_ATTEMPT_1",
+      "tx_hash": "0xdf01a26b16a5cef7460c017f6f1bcacf1429c3f942a53a03ccf325d24e6c20e5",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xdf01a26b16a5cef7460c017f6f1bcacf1429c3f942a53a03ccf325d24e6c20e5",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "PROPOSING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-b:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4B_EVAL_U_B_ATTEMPT_2",
+      "tx_hash": "0x62e4ce6e16d966ef97c2a20807e11270cf6251007eacacc4ae7d100d1f8269d5",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x62e4ce6e16d966ef97c2a20807e11270cf6251007eacacc4ae7d100d1f8269d5",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-b:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4B_EVAL_U_B_ATTEMPT_3",
+      "tx_hash": "0xffffdcca42e7c4e2fcf41bb687cab8dfa7ebf18dfe1aec0792b0be307521b291",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xffffdcca42e7c4e2fcf41bb687cab8dfa7ebf18dfe1aec0792b0be307521b291",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-b:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
+      "stderr": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U4B_EVAL_U_B_ATTEMPT_4",
+      "tx_hash": "0xae88af9e90d2ac4702183b56fe9295fdaa7f4a09d35b3d32dd26b7f948053e82",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xae88af9e90d2ac4702183b56fe9295fdaa7f4a09d35b3d32dd26b7f948053e82",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "PROPOSING",
         "REVEALING",
         "ACCEPTED",
         "FINALIZED"
@@ -806,41 +1315,146 @@
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
       "leader_execution_result": "SUCCESS",
-      "return_or_error": "50",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-b:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
       "stderr": null,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree"
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
       },
       "expected_failure": false,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     },
     {
-      "step": "X11_NO_PENDING_PAYOUT",
-      "tx_hash": "0x9f60caa27a191ae92927f2baac9e01988b1c88d38fbd2cfca9c32570e026cf6a",
-      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x9f60caa27a191ae92927f2baac9e01988b1c88d38fbd2cfca9c32570e026cf6a",
+      "step": "U4B_EVAL_U_B_ATTEMPT_5",
+      "tx_hash": "0xf021899b462033b1d46593a5774e4c2d416364669935842aa4686f6c2fe9e8cb",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xf021899b462033b1d46593a5774e4c2d416364669935842aa4686f6c2fe9e8cb",
       "accepted_seen": true,
       "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
         "ACCEPTED",
         "FINALIZED"
       ],
       "final_status": "FINALIZED",
       "consensus_result": "MAJORITY_AGREE",
-      "leader_execution_result": "ERROR",
-      "return_or_error": "NO_PENDING_PAYOUT",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "EVALUATED:bess-unwind-guard:u-b:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE",
       "stderr": null,
       "votes": {
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "S7_COMPLETED_PHASE_OUTAGE_UNWIND",
+      "tx_hash": "0x787da34a5ec63ae188a0fc137d65e1067de6c1de6609632f68ebe56dc8579b44",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x787da34a5ec63ae188a0fc137d65e1067de6c1de6609632f68ebe56dc8579b44",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "UNWOUND_REFUNDED:bess-unwind-guard",
+      "stderr": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
         "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U5A_WITHDRAW_BUYER_UNWIND",
+      "tx_hash": "0xee47ba4b7b30d03eb97f67274fa524213ca364ee174489c85d90be8a798a9a67",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xee47ba4b7b30d03eb97f67274fa524213ca364ee174489c85d90be8a798a9a67",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "100",
+      "stderr": null,
+      "votes": {
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
-      "expected_failure": true,
-      "contract_address": "0x33e1CA90d4ff4E58ECed6De49d40A4ee155356c4"
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U5B_WITHDRAW_VENDOR_A_UNWIND",
+      "tx_hash": "0xbd3050643b5bf22efb41ff943d5278ef29cd3e7affcffe295046fb4e2ce5c5f0",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xbd3050643b5bf22efb41ff943d5278ef29cd3e7affcffe295046fb4e2ce5c5f0",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "PENDING",
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "10",
+      "stderr": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
+    },
+    {
+      "step": "U5C_WITHDRAW_VENDOR_B_UNWIND",
+      "tx_hash": "0xce6a2d6c58f72550a52652f6f720d36ba3ba878fa83257a93ad20a21a1513449",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xce6a2d6c58f72550a52652f6f720d36ba3ba878fa83257a93ad20a21a1513449",
+      "accepted_seen": true,
+      "observed_statuses": [
+        "COMMITTING",
+        "ACCEPTED",
+        "FINALIZED"
+      ],
+      "final_status": "FINALIZED",
+      "consensus_result": "MAJORITY_AGREE",
+      "leader_execution_result": "SUCCESS",
+      "return_or_error": "10",
+      "stderr": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "expected_failure": false,
+      "contract_address": "0x944Ea82b26E21f0FBC7C6a6a808a97E02c922121"
     }
   ],
   "readbacks": {
@@ -863,12 +1477,12 @@
     "after_S1_tender": {
       "awarded_at": 0,
       "bid_ids": [],
-      "buyer": "0x82af55c240f251b7a77d8d2e08f021b9fb0eb7c8",
+      "buyer": "0xee24133cdc7a8436bb90dfd3aeca35a6626c24bc",
       "canonical_repo_prefix": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/",
       "clearing_price": 0,
-      "commit_deadline": 1795518403,
+      "commit_deadline": 1796693786,
       "committed_count": 0,
-      "created_at": 1795514803,
+      "created_at": 1796690186,
       "forfeited_bonds": 0,
       "mandatory_requirements": "Utility Grid-Scale BESS Procurement: usable capacity >= 100 MWh, active UL-9540A thermal-runaway safety certification, and >= 6000 warranted full cycles.",
       "max_bidders": 3,
@@ -879,7 +1493,7 @@
       "revealed_count": 0,
       "status": "COMMIT_OPEN",
       "tender_id": "bess-live-v2",
-      "unwind_deadline": 1795525603,
+      "unwind_deadline": 1796700986,
       "winner_bid_id": "",
       "winner_bidder": ""
     },
@@ -890,23 +1504,23 @@
         "bid-b",
         "bid-c"
       ],
-      "buyer": "0x82af55c240f251b7a77d8d2e08f021b9fb0eb7c8",
+      "buyer": "0xee24133cdc7a8436bb90dfd3aeca35a6626c24bc",
       "canonical_repo_prefix": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/",
       "clearing_price": 0,
-      "commit_deadline": 1795518403,
+      "commit_deadline": 1796693786,
       "committed_count": 3,
-      "created_at": 1795514803,
+      "created_at": 1796690186,
       "forfeited_bonds": 0,
       "mandatory_requirements": "Utility Grid-Scale BESS Procurement: usable capacity >= 100 MWh, active UL-9540A thermal-runaway safety certification, and >= 6000 warranted full cycles.",
       "max_bidders": 3,
       "min_bid_bond": 50,
       "reserve_price": 1000,
-      "reveal_deadline": 1795518680,
+      "reveal_deadline": 1796693972,
       "reveal_window_seconds": 3600,
       "revealed_count": 0,
       "status": "REVEAL_OPEN",
       "tender_id": "bess-live-v2",
-      "unwind_deadline": 1795522280,
+      "unwind_deadline": 1796697572,
       "winner_bid_id": "",
       "winner_bidder": ""
     },
@@ -917,130 +1531,130 @@
         "bid-b",
         "bid-c"
       ],
-      "buyer": "0x82af55c240f251b7a77d8d2e08f021b9fb0eb7c8",
+      "buyer": "0xee24133cdc7a8436bb90dfd3aeca35a6626c24bc",
       "canonical_repo_prefix": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/",
       "clearing_price": 0,
-      "commit_deadline": 1795518403,
+      "commit_deadline": 1796693786,
       "committed_count": 3,
-      "created_at": 1795514803,
+      "created_at": 1796690186,
       "forfeited_bonds": 0,
       "mandatory_requirements": "Utility Grid-Scale BESS Procurement: usable capacity >= 100 MWh, active UL-9540A thermal-runaway safety certification, and >= 6000 warranted full cycles.",
       "max_bidders": 3,
       "min_bid_bond": 50,
       "reserve_price": 1000,
-      "reveal_deadline": 1795518680,
+      "reveal_deadline": 1796693972,
       "reveal_window_seconds": 3600,
       "revealed_count": 3,
       "status": "REVEAL_OPEN",
       "tender_id": "bess-live-v2",
-      "unwind_deadline": 1795522280,
+      "unwind_deadline": 1796697572,
       "winner_bid_id": "",
       "winner_bidder": ""
     },
     "after_S4A_bid_a": {
       "bid_bond": 50,
       "bid_id": "bid-a",
-      "bidder": "0x5b5bea56f39828a79560b1663588b0301df065dd",
-      "commit_hash": "5e739032a1bba0cd677daec18e44d8672101b0ca91f1477bcb00914558f718ec",
-      "committed_at": 1795514966,
+      "bidder": "0xbc6b3e544b0251bda646b62df97fb6b9155cb0b3",
+      "commit_hash": "28a4b5bc839b92aeac606c9dff0ee539752f7410f8d017ef3739dbc25aaa4442",
+      "committed_at": 1796690298,
       "content_hash": "55d9926c6e42cef63eb73969342bb2eb61bdf260274c6e351c94f6b20e4bfbc2",
-      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_a_lowball_no_cert.txt",
+      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_a_lowball_no_cert.txt",
       "eval_attempts": 1,
       "eval_reason": "COMPLIANCE_CERT_MISSING",
       "eval_verdict": "DISQUALIFIED",
-      "evaluated_at": 1795515800,
+      "evaluated_at": 1796690753,
       "evidence_digest": "55d9926c6e42cef63eb73969342bb2eb61bdf260274c6e351c94f6b20e4bfbc2",
       "price": 417,
-      "revealed_at": 1795515444,
+      "revealed_at": 1796690598,
       "status": "REVEALED",
       "tender_id": "bess-live-v2"
     },
     "after_S4B_bid_b": {
       "bid_bond": 50,
       "bid_id": "bid-b",
-      "bidder": "0xd20a86325b417266a091c19b4c59fa86cbcb532e",
-      "commit_hash": "310bda2a371cb3047e8b1d5a1396a48f01f88814ec143eb5fb73e741ff6ef31b",
-      "committed_at": 1795515024,
+      "bidder": "0xaa9c3b327f4ccc6f27eaa14a5ae472eb4aa6aaaa",
+      "commit_hash": "f0b5c0d5e6600442dc593481fb3142c3136c38df0fb2b867ea06968c207742fc",
+      "committed_at": 1796690337,
       "content_hash": "c5e88ffa6efefb2a80917b2d6d46654013176d4f949e81d0d2165978f9cc6c50",
-      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_b_compliant_winner.txt",
+      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_b_compliant_winner.txt",
       "eval_attempts": 1,
       "eval_reason": "ALL_REQUIREMENTS_MET",
       "eval_verdict": "ELIGIBLE",
-      "evaluated_at": 1795515874,
+      "evaluated_at": 1796690800,
       "evidence_digest": "c5e88ffa6efefb2a80917b2d6d46654013176d4f949e81d0d2165978f9cc6c50",
       "price": 673,
-      "revealed_at": 1795515585,
+      "revealed_at": 1796690637,
       "status": "REVEALED",
       "tender_id": "bess-live-v2"
     },
     "after_S4C_bid_c": {
       "bid_bond": 50,
       "bid_id": "bid-c",
-      "bidder": "0x868635fbf3b49529b308381b5076401ba98b00db",
-      "commit_hash": "882116c4b6cc1a21a0f03c0fea75ddad21da091b718df9adeb850f2e63a5d003",
-      "committed_at": 1795515080,
+      "bidder": "0xfbf874ac6dd69105ce407a1b71f4c2adf5146270",
+      "commit_hash": "a0e4dce94a8b25ede439bd31803053154ec861f2cdf0ce0cad3b15e57716df02",
+      "committed_at": 1796690372,
       "content_hash": "eb35d18e5d2bbc4c2f526f75d815fd76eaee094333a302393dbdf6c778ef48bf",
-      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/780698d213d0673c148210a0a3766574bf3e6eb2/evidence/bid_c_compliant_runnerup.txt",
+      "dossier_url": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/417785f58a2898a0c5a5ff77c05deb4f3eb9eeec/evidence/bid_c_compliant_runnerup.txt",
       "eval_attempts": 1,
       "eval_reason": "ALL_REQUIREMENTS_MET",
       "eval_verdict": "ELIGIBLE",
-      "evaluated_at": 1795515952,
+      "evaluated_at": 1796690847,
       "evidence_digest": "eb35d18e5d2bbc4c2f526f75d815fd76eaee094333a302393dbdf6c778ef48bf",
       "price": 829,
-      "revealed_at": 1795515670,
+      "revealed_at": 1796690675,
       "status": "REVEALED",
       "tender_id": "bess-live-v2"
     },
     "after_S5_tender": {
-      "awarded_at": 1795516064,
+      "awarded_at": 1796690932,
       "bid_ids": [
         "bid-a",
         "bid-b",
         "bid-c"
       ],
-      "buyer": "0x82af55c240f251b7a77d8d2e08f021b9fb0eb7c8",
+      "buyer": "0xee24133cdc7a8436bb90dfd3aeca35a6626c24bc",
       "canonical_repo_prefix": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/",
       "clearing_price": 829,
-      "commit_deadline": 1795518403,
+      "commit_deadline": 1796693786,
       "committed_count": 3,
-      "created_at": 1795514803,
+      "created_at": 1796690186,
       "forfeited_bonds": 0,
       "mandatory_requirements": "Utility Grid-Scale BESS Procurement: usable capacity >= 100 MWh, active UL-9540A thermal-runaway safety certification, and >= 6000 warranted full cycles.",
       "max_bidders": 3,
       "min_bid_bond": 50,
       "reserve_price": 1000,
-      "reveal_deadline": 1795518680,
+      "reveal_deadline": 1796693972,
       "reveal_window_seconds": 3600,
       "revealed_count": 3,
       "status": "AWARDED",
       "tender_id": "bess-live-v2",
-      "unwind_deadline": 1795522280,
+      "unwind_deadline": 1796697572,
       "winner_bid_id": "bid-b",
-      "winner_bidder": "0xd20a86325b417266a091c19b4c59fa86cbcb532e"
+      "winner_bidder": "0xaa9c3b327f4ccc6f27eaa14a5ae472eb4aa6aaaa"
     },
     "after_S6A_WITHDRAW_VENDOR_B_transfer": {
       "expected_payout_wei": "879",
       "contract_balance_before_wei": "1150",
       "contract_balance_after_wei": "271",
       "contract_disbursed_wei": "879",
-      "eoa_before_wei": "9449603999993014",
-      "eoa_after_wei": "9370751999993070"
+      "eoa_before_wei": "9449603999993954",
+      "eoa_after_wei": "9370751999994010"
     },
     "after_S6B_WITHDRAW_BUYER_transfer": {
       "expected_payout_wei": "171",
       "contract_balance_before_wei": "271",
       "contract_balance_after_wei": "100",
       "contract_disbursed_wei": "171",
-      "eoa_before_wei": "9606859999994180",
-      "eoa_after_wei": "9528007999993293"
+      "eoa_before_wei": "9606859999994415",
+      "eoa_after_wei": "9528007999993763"
     },
     "after_S6C_WITHDRAW_VENDOR_A_transfer": {
       "expected_payout_wei": "50",
       "contract_balance_before_wei": "100",
       "contract_balance_after_wei": "50",
       "contract_disbursed_wei": "50",
-      "eoa_before_wei": "9685487999995953",
-      "eoa_after_wei": "9606635999995180"
+      "eoa_before_wei": "9685487999996658",
+      "eoa_after_wei": "9606635999995885"
     },
     "after_S6D_WITHDRAW_VENDOR_C_transfer": {
       "expected_payout_wei": "50",
@@ -1050,13 +1664,39 @@
       "eoa_before_wei": "9764115999997011",
       "eoa_after_wei": "9685263999996238"
     },
+    "after_S7_unwind_tender": {
+      "awarded_at": 1796691898,
+      "bid_ids": [
+        "u-a",
+        "u-b"
+      ],
+      "buyer": "0xee24133cdc7a8436bb90dfd3aeca35a6626c24bc",
+      "canonical_repo_prefix": "https://raw.githubusercontent.com/Kanezar3/Blind-Tender/",
+      "clearing_price": 0,
+      "commit_deadline": 1796694884,
+      "committed_count": 2,
+      "created_at": 1796691284,
+      "forfeited_bonds": 0,
+      "mandatory_requirements": "Utility Grid-Scale BESS Procurement: usable capacity >= 100 MWh, active UL-9540A thermal-runaway safety certification, and >= 6000 warranted full cycles.",
+      "max_bidders": 2,
+      "min_bid_bond": 10,
+      "reserve_price": 100,
+      "reveal_deadline": 1796694961,
+      "reveal_window_seconds": 3600,
+      "revealed_count": 2,
+      "status": "UNWOUND_REFUNDED",
+      "tender_id": "bess-unwind-guard",
+      "unwind_deadline": 1796698561,
+      "winner_bid_id": "",
+      "winner_bidder": ""
+    },
     "final_accounting": {
       "contract_balance": 0,
-      "total_deposited": 1150,
+      "total_deposited": 1270,
       "total_locked_bonds": 0,
       "total_locked_reserves": 0,
       "total_pending_withdrawals": 0,
-      "total_withdrawn": 1150
+      "total_withdrawn": 1270
     }
   }
 }
