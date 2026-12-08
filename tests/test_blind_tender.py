@@ -681,3 +681,76 @@ def test_accounting_conservation_invariant_across_full_lifecycle():
     assert final_acc["total_locked_bonds"] == 0
     assert final_acc["total_pending_withdrawals"] == 0
     assert final_acc["total_deposited"] == final_acc["total_withdrawn"] == 2150
+
+
+# -----------------------------------------------------------------------------
+# 11. Early Unwind Attack Blocked While Reveal Window Open; Completed-Phase & Timeout Work
+# -----------------------------------------------------------------------------
+def test_early_unwind_blocked_while_reveal_window_open():
+    c = BlindTender()
+    set_time(1795000000)
+
+    dead_url = f"{BASE_URL}unavailable_dossier.txt"
+    dead_hash = "bb" * 32
+    mock_web_responses[dead_url] = MockWebResponse(status=404, body=b"Not Found")
+
+    # Tender A: First bidder reveals unavailable dossier & exhausts 5 evals while VendorB hasn't revealed
+    _deposit(c, ADDR_BUYER, 500)
+    c.open_tender("t-early", 500, 2, 600, 600, MANDATORY_REQS, REPO_PREFIX)
+    _deposit(c, ADDR_VENDOR_A, 25)
+    _deposit(c, ADDR_VENDOR_B, 25)
+
+    set_sender(ADDR_VENDOR_A)
+    c.commit_bid("t-early", "e-a", 25, compute_bid_commitment("t-early", "e-a", ADDR_VENDOR_A, 300, dead_hash, "sa"))
+    set_sender(ADDR_VENDOR_B)
+    c.commit_bid("t-early", "e-b", 25, compute_bid_commitment("t-early", "e-b", ADDR_VENDOR_B, 400, dead_hash, "sb"))
+
+    # Only VendorA reveals while reveal window is still open (now < reveal_deadline)
+    set_sender(ADDR_VENDOR_A)
+    c.reveal_bid("t-early", "e-a", 300, "sa", dead_url, dead_hash)
+
+    set_sender(ADDR_AUDITOR)
+    for _ in range(MAX_EVAL_ATTEMPTS):
+        assert c.evaluate_bid("t-early", "e-a") == "EVALUATED:t-early:e-a:UNVERIFIABLE:FETCH_OR_PARSE_FAILURE"
+
+    # ATTACK BLOCKED: VendorA cannot unwind the tender before VendorB reveals or reveal_deadline passes!
+    set_sender(ADDR_VENDOR_A)
+    with pytest.raises(UserError, match="UNWIND_CONDITIONS_NOT_MET"):
+        c.unwind_unverifiable_tender("t-early")
+
+    # Once reveal_deadline is reached with only VendorA revealed (and maxed UNVERIFIABLE), unwind succeeds!
+    set_time(1795000601)
+    assert c.unwind_unverifiable_tender("t-early") == "UNWOUND_REFUNDED:t-early"
+    assert c.get_pending_payout(ADDR_BUYER) == 500
+    assert c.get_pending_payout(ADDR_VENDOR_A) == 25
+    assert c.get_pending_payout(ADDR_VENDOR_B) == 25
+    _assert_conservation(c)
+
+    # Tender B: Completed-phase outage via all committed bids revealed & maxed UNVERIFIABLE before deadline
+    set_time(1795001000)
+    set_sender(ADDR_BUYER)
+    c.open_tender("t-all-rev", 500, 2, 600, 600, MANDATORY_REQS, REPO_PREFIX)
+    set_sender(ADDR_VENDOR_A)
+    c.commit_bid("t-all-rev", "r-a", 25, compute_bid_commitment("t-all-rev", "r-a", ADDR_VENDOR_A, 300, dead_hash, "s1"))
+    set_sender(ADDR_VENDOR_B)
+    c.commit_bid("t-all-rev", "r-b", 25, compute_bid_commitment("t-all-rev", "r-b", ADDR_VENDOR_B, 400, dead_hash, "s2"))
+
+    set_sender(ADDR_VENDOR_A)
+    c.reveal_bid("t-all-rev", "r-a", 300, "s1", dead_url, dead_hash)
+    set_sender(ADDR_AUDITOR)
+    for _ in range(MAX_EVAL_ATTEMPTS):
+        c.evaluate_bid("t-all-rev", "r-a")
+
+    # Still blocked while r-b unrevealed
+    with pytest.raises(UserError, match="UNWIND_CONDITIONS_NOT_MET"):
+        c.unwind_unverifiable_tender("t-all-rev")
+
+    # Now r-b reveals and also exhausts 5 UNVERIFIABLE -> reveal phase complete -> early unwind succeeds!
+    set_sender(ADDR_VENDOR_B)
+    c.reveal_bid("t-all-rev", "r-b", 400, "s2", dead_url, dead_hash)
+    set_sender(ADDR_AUDITOR)
+    for _ in range(MAX_EVAL_ATTEMPTS):
+        c.evaluate_bid("t-all-rev", "r-b")
+
+    assert c.unwind_unverifiable_tender("t-all-rev") == "UNWOUND_REFUNDED:t-all-rev"
+    _assert_conservation(c)

@@ -766,6 +766,106 @@ async function main() {
     tx(roles.attacker.client, "withdraw_payout", [], "X11_NO_PENDING_PAYOUT", true, 0n, "NO_PENDING_PAYOUT")
   );
 
+  // ---------------------------------------------------------------------------
+  // Tender 2 (bess-unwind-guard): Live proof of Steward Request fix
+  // 1) First bidder reveals 404 dossier & exhausts 5 evals while reveal window open
+  //    and 2nd bidder unrevealed -> X12_EARLY_UNWIND_BLOCKED (UNWIND_CONDITIONS_NOT_MET)
+  // 2) Second bidder reveals 404 dossier & exhausts 5 evals (reveal phase complete)
+  //    -> S7_COMPLETED_PHASE_OUTAGE_UNWIND succeeds (UNWOUND_REFUNDED) & 100% refunded
+  // ---------------------------------------------------------------------------
+  const UNWIND_TENDER = "bess-unwind-guard";
+  const deadUrl = `${REPO_PREFIX}${commitSha}/evidence/nonexistent_404_dossier.txt`;
+  const deadHash = "bb".repeat(32);
+
+  await runStep("U0_DEPOSIT_BUYER_UNWIND", async () =>
+    tx(roles.buyer.client, "deposit_escrow", [], "U0_DEPOSIT_BUYER_UNWIND", false, 100n)
+  );
+  await runStep("U0A_DEPOSIT_VENDOR_A_UNWIND", async () =>
+    tx(roles.vendorA.client, "deposit_escrow", [], "U0A_DEPOSIT_VENDOR_A_UNWIND", false, 10n)
+  );
+  await runStep("U0B_DEPOSIT_VENDOR_B_UNWIND", async () =>
+    tx(roles.vendorB.client, "deposit_escrow", [], "U0B_DEPOSIT_VENDOR_B_UNWIND", false, 10n)
+  );
+  await runStep("U1_OPEN_UNWIND_TENDER", async () =>
+    tx(
+      roles.buyer.client,
+      "open_tender",
+      [UNWIND_TENDER, 100, 2, 3600, 3600, MANDATORY_REQS, REPO_PREFIX],
+      "U1_OPEN_UNWIND_TENDER",
+      false
+    )
+  );
+
+  const huA = computeBidCommitment(UNWIND_TENDER, "u-a", roles.vendorA.address, 80, deadHash, "salt-u-a");
+  const huB = computeBidCommitment(UNWIND_TENDER, "u-b", roles.vendorB.address, 90, deadHash, "salt-u-b");
+  await runStep("U2A_COMMIT_U_A", async () =>
+    tx(roles.vendorA.client, "commit_bid", [UNWIND_TENDER, "u-a", 10, huA], "U2A_COMMIT_U_A", false)
+  );
+  await runStep("U2B_COMMIT_U_B", async () =>
+    tx(roles.vendorB.client, "commit_bid", [UNWIND_TENDER, "u-b", 10, huB], "U2B_COMMIT_U_B", false)
+  );
+
+  // Only Vendor A reveals unavailable dossier while Vendor B is still unrevealed
+  await runStep("U3A_REVEAL_U_A_404", async () =>
+    tx(roles.vendorA.client, "reveal_bid", [UNWIND_TENDER, "u-a", 80, "salt-u-a", deadUrl, deadHash], "U3A_REVEAL_U_A_404", false)
+  );
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    await runStep(`U4A_EVAL_U_A_ATTEMPT_${attempt}`, async () =>
+      tx(roles.auditor.client, "evaluate_bid", [UNWIND_TENDER, "u-a"], `U4A_EVAL_U_A_ATTEMPT_${attempt}`, false)
+    );
+  }
+
+  // X12: Early unwind attack MUST be blocked while reveal window is still open and u-b unrevealed!
+  await runStep("X12_EARLY_UNWIND_BLOCKED", async () =>
+    tx(
+      roles.vendorA.client,
+      "unwind_unverifiable_tender",
+      [UNWIND_TENDER],
+      "X12_EARLY_UNWIND_BLOCKED",
+      true,
+      0n,
+      "UNWIND_CONDITIONS_NOT_MET"
+    )
+  );
+
+  // Now Vendor B also reveals unavailable dossier (reveal phase complete: 2/2 revealed) and exhausts 5 evals
+  await runStep("U3B_REVEAL_U_B_404", async () =>
+    tx(roles.vendorB.client, "reveal_bid", [UNWIND_TENDER, "u-b", 90, "salt-u-b", deadUrl, deadHash], "U3B_REVEAL_U_B_404", false)
+  );
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    await runStep(`U4B_EVAL_U_B_ATTEMPT_${attempt}`, async () =>
+      tx(roles.auditor.client, "evaluate_bid", [UNWIND_TENDER, "u-b"], `U4B_EVAL_U_B_ATTEMPT_${attempt}`, false)
+    );
+  }
+
+  // S7: Completed-phase systemic outage unwind succeeds and refunds 100%
+  await runStep("S7_COMPLETED_PHASE_OUTAGE_UNWIND", async () => {
+    const rec = await tx(
+      roles.auditor.client,
+      "unwind_unverifiable_tender",
+      [UNWIND_TENDER],
+      "S7_COMPLETED_PHASE_OUTAGE_UNWIND",
+      false
+    );
+    readbacks.after_S7_unwind_tender = JSON.parse(
+      await readWithRetry(roles.buyer.client, contractAddress, "get_tender", [UNWIND_TENDER])
+    );
+    if (readbacks.after_S7_unwind_tender.status !== "UNWOUND_REFUNDED") {
+      throw new Error("Expected UNWOUND_REFUNDED: " + JSON.stringify(readbacks.after_S7_unwind_tender));
+    }
+    return rec;
+  });
+
+  for (const [stepName, roleKey] of [
+    ["U5A_WITHDRAW_BUYER_UNWIND", "buyer"],
+    ["U5B_WITHDRAW_VENDOR_A_UNWIND", "vendorA"],
+    ["U5C_WITHDRAW_VENDOR_B_UNWIND", "vendorB"],
+  ]) {
+    await runStep(stepName, async () =>
+      tx(roles[roleKey].client, "withdraw_payout", [], stepName, false)
+    );
+  }
+
   // Final accounting readback
   readbacks.final_accounting = JSON.parse(
     await readWithRetry(roles.buyer.client, contractAddress, "get_accounting_state", [])
@@ -777,12 +877,12 @@ async function main() {
   console.log(JSON.stringify(readbacks.final_accounting, null, 2));
   if (
     readbacks.final_accounting.contract_balance !== 0 ||
-    readbacks.final_accounting.total_deposited !== 1150 ||
-    readbacks.final_accounting.total_withdrawn !== 1150
+    readbacks.final_accounting.total_deposited !== 1270 ||
+    readbacks.final_accounting.total_withdrawn !== 1270
   ) {
     throw new Error("Final accounting conservation failed: " + JSON.stringify(readbacks.final_accounting));
   }
-  console.log("ALL LIVE STUDIONET V2 STEPS VERIFIED & SAVED TO release_manifest.json!");
+  console.log("ALL LIVE STUDIONET V3 STEPS VERIFIED & SAVED TO release_manifest.json!");
 }
 
 main().catch((err) => {

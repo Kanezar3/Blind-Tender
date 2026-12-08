@@ -896,9 +896,12 @@ Return ONLY valid JSON:
     @gl.public.write
     def unwind_unverifiable_tender(self, tender_id: str) -> str:
         """
-        Safe no-fault unwind ONLY if ALL revealed bids hit MAX_EVAL_ATTEMPTS = 5 with
-        UNVERIFIABLE (systemic outage, preventing single-bidder griefing) OR
-        `unwind_deadline` passes without award. Refunds 100% of reserve & all bid bonds.
+        Safe no-fault unwind ONLY if:
+        - The reveal phase is complete (all committed bids revealed OR `reveal_deadline`
+          reached) AND every revealed bid hit MAX_EVAL_ATTEMPTS = 5 with UNVERIFIABLE
+          (systemic outage, preventing early single-bidder griefing), OR
+        - `unwind_deadline` passes without award.
+        Refunds 100% of reserve & all bid bonds.
         """
         raw_t = self.tenders.get(tender_id, "")
         if not raw_t:
@@ -919,10 +922,18 @@ Return ONLY valid JSON:
             if b["status"] == "REVEALED":
                 revealed_objs.append(b)
 
-        all_revealed_maxed_unverifiable = len(revealed_objs) > 0 and all(
-            b["eval_verdict"] == "UNVERIFIABLE"
-            and int(b["eval_attempts"]) >= MAX_EVAL_ATTEMPTS
-            for b in revealed_objs
+        reveal_phase_complete = (
+            int(t["revealed_count"]) == int(t["committed_count"])
+            or now >= int(t["reveal_deadline"])
+        )
+        all_revealed_maxed_unverifiable = (
+            reveal_phase_complete
+            and len(revealed_objs) > 0
+            and all(
+                b["eval_verdict"] == "UNVERIFIABLE"
+                and int(b["eval_attempts"]) >= MAX_EVAL_ATTEMPTS
+                for b in revealed_objs
+            )
         )
 
         if not (all_revealed_maxed_unverifiable or timed_out):
